@@ -8,11 +8,11 @@ layout: default
   <div class="wrap hero-inner">
     <div class="hero-text">
       <p class="eyebrow">{{ p.hero.eyebrow }}</p>
-      <h1>{{ p.hero.name }}</h1>
-      <p class="hero-role">{{ p.hero.role }}</p>
+      <h1>{{ p.hero.headline }}</h1>
       <p class="hero-intro">{{ p.hero.intro }}</p>
       <p class="hero-actions">
         <a class="btn btn-mint" href="#research">View research</a>
+        {% if site.contact.show %}<a class="btn btn-ghost" href="#contact">Get in touch</a>{% endif %}
       </p>
     </div>
     

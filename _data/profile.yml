@@ -4,10 +4,10 @@
 # ---------------------------------------------------------------
 
 hero:
-  eyebrow: "Research at the water's edge"
-  name: "Dr. Amina Saeed"
-  role: "Environmental and chemical engineer, water researcher & data scientist"
-  intro: "I study how physical and biogeochemical processes control oxygen, carbon and nutrients in rivers, estuaries and coastal waters, and combine high-frequency sensors, 3D models and machine learning to explain and forecast water quality."
+  eyebrow: "Water research & data science"
+  # The main message, in large type. Keep it to about 10 words.
+  headline: "Understanding and forecasting water quality, from river to coast"
+  intro: "I'm an environmental and chemical engineer and data scientist. I combine high-frequency sensors, 3D models and machine learning to explain what controls oxygen, carbon and nutrients in water."
   # Add your photo to assets/images/ and put its path here, e.g. "/assets/images/portrait.jpg".
   # Leave blank to show the painted placeholder.
   #portrait: ""
