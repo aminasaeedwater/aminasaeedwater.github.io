@@ -1,10 +1,8 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="{{ '/' | relative_url }}">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M5 9.5c2.3-1.6 4.7-1.6 7 0s4.7 1.6 7 0M5 14.5c2.3-1.6 4.7-1.6 7 0s4.7 1.6 7 0"/></svg>
-      </span>
-      <span class="brand-name">{{ site.title }}<span aria-hidden="true"> · </span><span class="brand-tag">{{ site.tagline }}</span></span>
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><defs><clipPath id="brand-drop"><path d="M32 2.5 C35.5 8.5 52 23 52 41 A20 20 0 0 1 12 41 C12 23 28.5 8.5 32 2.5 Z"/></clipPath></defs><g clip-path="url(#brand-drop)"><rect x="12" y="0" width="5.76" height="64" fill="#0F3D50"/><rect x="20.56" y="0" width="5.76" height="64" fill="#0F3D50"/><rect x="29.12" y="0" width="5.76" height="64" fill="#0F3D50"/><rect x="37.68" y="0" width="5.76" height="64" fill="#199A7E"/><rect x="46.24" y="0" width="5.76" height="64" fill="#0F3D50"/></g></svg>
+      <span class="brand-name">{{ site.title }}<span class="visually-hidden"> · </span><span class="brand-tag">{{ site.tagline }}</span></span>
     </a>
     <nav aria-label="Main">
       <ul>

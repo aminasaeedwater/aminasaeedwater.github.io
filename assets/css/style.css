@@ -6,10 +6,13 @@
 
 :root {
   --navy:       #0F3D50;   /* hero, page headers, course band */
-  --navy-deep:  #0B2E3E;   /* contact + footer */
+  --navy-deep:  #092D3D;   /* contact + footer (Deep Tide) */
   --navy-card:  #1C4859;   /* form card on dark */
   --mint:       #A9E4D8;   /* buttons, highlights on dark */
-  --mint-wash:  #E7F4EF;   /* pale banded sections */
+  --mint-wash:  #E8F4F0;   /* pale banded sections (Foam) */
+  --signal:     #7EE8C4;   /* brand Signal Mint: logo accent on dark */
+  --lagoon:     #199A7E;   /* brand Lagoon: logo accent on light */
+  --reed:       #4E6B72;   /* brand Reed: logo tagline on light */
   --paper:      #F7F9F7;   /* main page background */
   --studio:     #F5F3EE;   /* art section: watercolour paper */
   --white:      #FFFFFF;
@@ -21,7 +24,7 @@
   --below:      var(--paper); /* colour under a waterline */
 
   --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
-  --font-body: "DM Sans", "Avenir Next", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
 
   --wrap: 72rem;
   --narrow: 44rem;
@@ -78,11 +81,12 @@ code { font-size: .88em; background: var(--mint-wash); padding: .1em .35em; bord
 /* ---------- Header ---------- */
 .site-header { background: var(--paper); border-bottom: 1px solid var(--line); position: relative; z-index: 5; }
 .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1.5rem; padding-top: .9rem; padding-bottom: .9rem; }
-.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; }
-.brand-mark { width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--navy); display: grid; place-items: center; }
-.brand-mark svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: var(--mint); stroke-width: 2; stroke-linecap: round; }
-.brand-name { font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
-.brand-tag { font-weight: 500; }
+/* Logo: Measured Drop mark + wordmark (Fraunces name, Inter tagline), as in the brand kit */
+.brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; }
+.brand-mark { width: 2.5rem; height: 2.5rem; flex: none; display: block; }
+.brand-name { display: flex; flex-direction: column; font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; line-height: 1.05; letter-spacing: -0.005em; color: var(--navy); font-variation-settings: "SOFT" 50; }
+.brand-tag { font-family: var(--font-body); font-size: .62rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--reed); margin-top: .3rem; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .site-header ul { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; list-style: none; margin: 0; padding: 0; }
 .site-header nav a { font-size: .92rem; color: var(--text); text-decoration: none; padding: .25rem 0; border-bottom: 1.5px solid transparent; }
 .site-header nav a:hover, .site-header nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--teal); }
@@ -294,7 +298,8 @@ code { font-size: .88em; background: var(--mint-wash); padding: .1em .35em; bord
 /* ---------- Footer ---------- */
 .site-footer { background: var(--navy-deep); color: #A8C6C2; font-size: .88rem; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-top: 1.75rem; padding-bottom: 2rem; border-top: 1px solid rgba(255,255,255,.12); }
-.footer-name { margin: 0; color: #fff; }
+.footer-name { margin: 0; color: #fff; display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0 .1rem; }
+.footer-mark { width: 1.75rem; height: 1.75rem; flex: none; margin-right: .55rem; }
 .footer-name span { color: #A8C6C2; margin-left: .5rem; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 1.2rem; list-style: none; margin: 0; padding: 0; }
 .site-footer a { color: #DCEDEA; text-decoration: none; }

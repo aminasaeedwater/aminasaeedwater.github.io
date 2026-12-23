@@ -63,7 +63,15 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
+# Brand (Measured Drop): logo for search engines, and the image
+# shown when a page is shared on LinkedIn, X, WhatsApp etc.
+logo: "/assets/icon-512.png"
+
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: "/assets/images/og-image.png"
   - scope:
       path: ""
       type: "posts"
