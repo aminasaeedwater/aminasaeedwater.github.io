@@ -4,87 +4,154 @@
 # ---------------------------------------------------------------
 
 hero:
-  eyebrow: "Water research & data science"
-  # The main message, in large type. Keep it to about 10 words.
-  headline: "Understanding and forecasting water quality, from river to coast"
-  intro: "I'm an environmental and chemical engineer and data scientist. I combine high-frequency sensors, 3D models and machine learning to explain what controls oxygen, carbon and nutrients in water."
-  # Add your photo to assets/images/ and put its path here, e.g. "/assets/images/portrait.jpg".
-  # Leave blank to show the painted placeholder.
-  #portrait: ""
-  #portrait_alt: "Portrait of Dr. Amina Saeed"
-  #portrait_caption: "In the field and in the studio"
+  eyebrow: "Dr. Amina Saeed, water data scientist"
+  # The main message, in large type. Keep it to about 12 words.
+  headline: "I turn water data into forecasts and tools that managers can act on"
+  intro: "I'm an environmental and chemical engineer and data scientist with experience in mining, government and research. I combine sensors, models and machine learning to show what is happening in the water, and what comes next."
+  # What you are open to. Leave blank to hide the line.
+  open_to: "Open to water and environmental data roles, consulting and research collaboration."
+  portrait: "/assets/images/portrait.jpg"
+  portrait_alt: "Dr. Amina Saeed"
+  # A CV for visitors to download. Upload the PDF to assets/ and put its path
+  # here, e.g. "/assets/amina-saeed-cv.pdf". Leave blank to hide the button.
+  # Use a general version: no phone number, no referees' details.
+  cv: ""
 
-about:
-  eyebrow: "About"
-  heading: "From sensors to forecasts"
-  text: "My PhD at The University of Western Australia coupled a high-frequency estuary observatory with a 3D water quality model to identify the controls on metabolism in the Swan–Canning Estuary. Since then I have collaborated on deep learning for water quality forecasting (Environmental Modelling & Software, 2024) and co-authored AlgAlert, an algal bloom early-warning model (Ecological Informatics, 2025)."
-  art_text: "In government (DBCA, Western Australia) and industry (BHP) I have turned models into operational tools: a real-time estuary water quality dashboard, a water accounting tool for mine sites, and machine-learning tools that predict ore grades and help managers decide where to mine. Earlier, I built and tested dissolved oxygen and thermophysical sensors at NYU and UWA."
-  # Replace or add to these with your own highlights.
-  stats:
-    - value: "PhD"
-      label: "The University of Western Australia"
-    - value: "3"
-      label: "sectors: research, government and industry"
-    - value: "2"
-      label: "published forecasting models (2024, 2025)"
+# The strip under the headline
+proof:
+  label: "Where I've worked and studied"
+  items:
+    - name: "BHP"
+      text: "Data analyst and water engineer"
+    - name: "DBCA"
+      text: "Western Australian Government"
+    - name: "UWA"
+      text: "PhD, Environmental Engineering"
+    - name: "NYU"
+      text: "MSc, Environmental Engineering"
+
+work:
+  heading: "Selected work"
+  intro: "Operational tools for industry and government, and published forecasting research. I describe work for employers in general terms because the details are confidential."
+  # Each case study: need, built and result. "result" and "links" are optional.
+  projects:
+    - title: "Real-time estuary dashboard"
+      where: "Department of Biodiversity, Conservation and Attractions (DBCA)"
+      need: "People who manage an estuary need to see its water quality as it changes."
+      built: "A real-time water quality dashboard that turned estuary data into an operational tool."
+    - title: "Water accounting for mine sites"
+      where: "BHP"
+      need: "Mine sites need a clear account of the water they use."
+      built: "A water accounting tool, built as an operational tool."
+    - title: "Predicting ore grades"
+      where: "BHP"
+      need: "Managers have to decide where to mine before every answer is in."
+      built: "Machine-learning tools that predict ore grades."
+      result: "Predictions that help managers decide where to mine."
+    - title: "AlgAlert: early warning for algal blooms"
+      where: "Published in Ecological Informatics, 2025"
+      need: "Bloom warnings are most useful before the bloom arrives."
+      built: "With two co-authors, a two-level model: it forecasts chlorophyll-a, then classifies conditions as bloom or no bloom."
+      result: "F1 scores of 0.98 for bloom and 0.99 for no bloom, on hourly data from Perth collected between December 2019 and January 2020."
+      links:
+        - text: "Read the AlgAlert paper"
+          url: "https://doi.org/10.1016/j.ecoinf.2025.103260"
+    - title: "Forecasting water quality with deep learning"
+      where: "Published in Environmental Modelling & Software, 2024"
+      need: "Forecasts are often held back by sparse, patchy monitoring data."
+      built: "As lead author, a deep-learning approach that forecasts several water quality variables together from high-frequency sensors."
+      result: "Tested on real data from the Swan–Canning Estuary. It also showed that strongly correlated variables are worth keeping when data are scarce."
+      links:
+        - text: "Read the forecasting paper"
+          url: "https://doi.org/10.1016/j.envsoft.2023.105884"
+    - title: "What controls an estuary's metabolism"
+      where: "PhD research, The University of Western Australia"
+      need: "Weekly samples miss much of what happens in an estuary."
+      built: "An approach that couples a high-frequency estuary observatory with a 3D water quality model."
+      result: "Identified the controls on metabolism in the Swan–Canning Estuary."
+      links:
+        - text: "Read the thesis record"
+          url: "https://doi.org/10.26182/2j6j-8e70"
+
+skills:
+  heading: "Skills and tools"
+  groups:
+    - title: "Modelling and forecasting"
+      text: "Machine learning, deep learning, time-series forecasting, 3D hydrodynamic and water quality modelling, model calibration and validation"
+    - title: "Water and environment"
+      text: "Water quality monitoring, high-frequency sensors, water accounting, estuary and catchment science"
+    - title: "Programming and data"
+      text: "Python, R, SQL, MATLAB, Git, PostgreSQL, SQL Server, AWS"
+    - title: "Dashboards and maps"
+      text: "R Shiny, Power BI, Excel, ArcGIS Pro, QGIS, Global Mapper"
 
 research:
-  eyebrow: "Questions worth exploring"
-  heading: "Research areas"
-  intro: "From rivers to estuaries and coastal waters, my work connects what we measure with what we can model, explain and forecast."
+  heading: "Research and publications"
+  intro: "From rivers to coastal waters, my research connects what we can measure with what we can explain and forecast."
   # icon can be: drop, waves, leaf, pulse, layers
   areas:
     - icon: drop
       title: "Oxygen, carbon and nutrients"
-      text: "How physical and biogeochemical processes control oxygen, carbon and nutrient dynamics in rivers, estuaries and coastal waters."
+      text: "How physical and biogeochemical processes control them in rivers, estuaries and coastal waters."
     - icon: pulse
       title: "High-frequency observation"
-      text: "In-situ sensors and estuary observatories that capture rapid changes in water quality, and the sensor design behind them."
+      text: "In-situ sensors and estuary observatories that capture rapid changes in water quality."
     - icon: layers
       title: "Models and machine learning"
-      text: "3D hydrodynamic–biogeochemical models and machine learning that explain what drives water quality and forecast what comes next."
+      text: "3D models and machine learning that explain what drives water quality and forecast it."
+  publications:
+    - year: "2025"
+      title: "AlgAlert: A two-level approach for algae bloom prediction using deep learning"
+      authors: "Alsini, A., Saeed, A., Amin, D."
+      venue: "Ecological Informatics, 90, 103260"
+      url: "https://doi.org/10.1016/j.ecoinf.2025.103260"
+    - year: "2024"
+      title: "Water quality multivariate forecasting using deep learning in a West Australian estuary"
+      authors: "Saeed, A., Alsini, A., Amin, D."
+      venue: "Environmental Modelling & Software, 171, 105884"
+      url: "https://doi.org/10.1016/j.envsoft.2023.105884"
+    - year: "2022"
+      title: "Identification of controls on estuary metabolism using high-frequency data and numerical modelling"
+      authors: "Saeed, A."
+      venue: "PhD thesis, The University of Western Australia"
+      url: "https://doi.org/10.26182/2j6j-8e70"
+    - year: "2019"
+      title: "An integrated modelling system for water quality forecasting in an urban eutrophic estuary: The Swan-Canning Estuary Virtual Observatory"
+      authors: "Huang, P., Trayler, K., Wang, B., Saeed, A., Oldham, C. E., Busch, B., Hipsey, M. R."
+      venue: "Journal of Marine Systems, 199, 103218"
+      url: "https://doi.org/10.1016/j.jmarsys.2019.103218"
+  note: "I also review papers for Environmental Modelling & Software and Earth Systems and Environment."
 
-work:
-  eyebrow: "From observation to insight"
-  heading: "Selected work"
-  intro: "Three projects that link field data, models and decisions."
-  projects:
-    - tag: "PhD research"
-      title: "What controls estuary metabolism"
-      text: "Coupled a high-frequency estuary observatory with a 3D water quality model to identify the controls on metabolism in the Swan–Canning Estuary."
-      outcome: "An integrated observation and modelling approach to estuary metabolism."
-      link: ""        # optional: thesis or paper URL
-    - tag: "Forecasting"
-      title: "Deep learning for water quality"
-      text: "Collaborated to implement deep-learning models that forecast water quality from monitoring data."
-      outcome: "Published in Environmental Modelling & Software (2024)."
-      link: ""        # optional: paper URL
-    - tag: "Early warning"
-      title: "AlgAlert"
-      text: "Co-authored an algal bloom early-warning model that turns water quality data into advance notice of blooms."
-      outcome: "Published in Ecological Informatics (2025)."
-      link: ""        # optional: paper URL
-
-
-
-journey:
-  eyebrow: "A research journey"
+about:
   heading: "From sensors to operational tools"
-  intro: "Each step has moved closer to putting water quality science in the hands of the people who manage water."
-  # Placeholder image: replace with a photo of your own, e.g. "/assets/images/estuary.jpg"
-  image: "/assets/images/art/river-journey.svg"
-  image_alt: "A river running through forest"
-  steps:
-    - title: "Sensor development, NYU and UWA"
-      text: "Built and tested dissolved oxygen and thermophysical sensors."
-    - title: "PhD, The University of Western Australia"
-      text: "Coupled a high-frequency estuary observatory with a 3D water quality model to identify the controls on metabolism in the Swan–Canning Estuary."
-    - title: "Government and industry, DBCA and BHP"
-      text: "Turned models into operational tools: a real-time estuary water quality dashboard, a water accounting tool for mine sites, and machine-learning tools to predict ore grades."
-    - title: "Forecasting water quality"
-      text: "Deep learning for water quality forecasting (2024) and the AlgAlert algal bloom early-warning model (2025)."
+  text: "I started out building and testing dissolved oxygen and thermophysical sensors at NYU and UWA. My PhD at The University of Western Australia took me from the sensor to the whole estuary, combining live observations with a 3D model."
+  text_2: "Since then I have worked in government and in mining, turning models into tools that people use to make decisions. I like work that sits between the science and the people who need an answer from it."
+  experience_heading: "Experience"
+  experience:
+    - years: "2024–2026"
+      title: "Specialist Data Analyst"
+      place: "BHP, Perth"
+    - years: "2023–2024"
+      title: "Water and Decarbonisation Engineer"
+      place: "BHP, Perth"
+    - years: "2022–2023"
+      title: "Environmental Officer, water quality monitoring and data products"
+      place: "DBCA, Perth"
+    - years: "2014–2016"
+      title: "Process Engineer"
+      place: "Abu Dhabi Marine Operating Company"
+  education_heading: "Education"
+  education:
+    - title: "PhD, Environmental Engineering"
+      place: "The University of Western Australia"
+    - title: "MSc, Environmental Engineering"
+      place: "New York University, summa cum laude"
+    - title: "BSc, Chemical Engineering"
+      place: "United Arab Emirates University, with distinction"
+    - title: "Micro-credential, Strategic Decarbonisation Management"
+      place: "Murdoch University, high distinction"
+  memberships: "Member of the Australian Water Association, Engineers Australia and AusIMM."
 
 contact:
-  eyebrow: "Start a conversation"
-  heading: "Get in touch"
-  text: "Questions about water quality modelling, forecasting tools, a collaboration or the course? Send a short message using the form."
+  heading: "Work with me"
+  text: "Hiring for a water or environmental data role, planning a project, or looking for a research collaborator? Tell me what you need and I'll get back to you."

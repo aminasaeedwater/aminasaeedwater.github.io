@@ -26,19 +26,18 @@ Almost everything is edited in two files. Open one on GitHub, click the pencil i
 | What you want to change | Where |
 |---|---|
 | Name in the top bar, contact email, LinkedIn, Instagram | `_config.yml` |
-| Hero text, about, stats, research areas, selected work, journey | `_data/profile.yml` |
-| Artworks: titles, medium, year, images, artist statement | `_data/profile.yml` → `studio:` |
+| Hero text, case studies, skills, publications, about, experience | `_data/profile.yml` |
 | Course title, status, sign-up link | `_config.yml` → `course:` |
 | Course outline, audience, FAQ | `_data/course.yml` |
 | Colours | top of `assets/css/style.css` |
 
-**Your portrait:** upload a photo (portrait orientation) to `assets/images/`, then set `portrait:` under `hero:` in `_data/profile.yml`, e.g. `"/assets/images/portrait.jpg"`. Until then a painting fills the frame.
+**Your portrait:** replace `assets/images/portrait.jpg` with a new photo (4:5, portrait orientation), or change the path under `hero:` in `_data/profile.yml`.
 
-**Your artwork:** the six paintings in `assets/images/art/` are placeholders. Photograph your work in daylight, crop to the edge of the paper, save as JPG under ~500 KB, upload to `assets/images/art/`, and update each `image:` path and caption under `studio: pieces:`. The first four appear on the home page; all of them appear on the Art page.
+**Contact form:** GitHub Pages can't send email, so the form needs a free form service. Create a form at formspree.io, copy its endpoint (looks like `https://formspree.io/f/abcdwxyz`) into `contact: form_action:` in `_config.yml`. Without it, the form is hidden and visitors see your email address and LinkedIn instead.
 
-**Contact form:** GitHub Pages can't send email, so the form needs a free form service. Create a form at formspree.io, copy its endpoint (looks like `https://formspree.io/f/abcdwxyz`) into `contact: form_action:` in `_config.yml`. Without it, the form opens the visitor's email app if you've set `author: email:`.
+**Course:** hidden for now. To bring it back, set `show: true` under `course:` in `_config.yml` and delete the `published: false` line in `course.md`.
 
-To hide the course until you're ready, set `show: false` under `course:` in `_config.yml`.
+**CV:** upload a PDF to `assets/` and set `cv:` under `hero:` in `_data/profile.yml`. The "Download CV" button then appears. Use a version without your phone number or referees' details.
 
 ---
 
@@ -48,7 +47,7 @@ To hide the course until you're ready, set `show: false` under `course:` in `_co
 2. Name it `YYYY-MM-DD-short-title.md`, for example `2026-11-02-pfas-explained.md`. The date in the name is the publish date.
 3. Paste the contents of `POST-TEMPLATE.md`, write your post, and click **Commit changes**.
 
-The three posts already in `_posts` are samples — edit or delete them.
+"Writing" appears in the menu and on the home page once there is at least one post. If there is no `_posts` folder yet, create it with your first post.
 
 **Images:** upload them to `assets/images/` and add them to a post with
 `![Description](/assets/images/photo.jpg)`. Keep photos under ~500 KB each.
@@ -90,15 +89,14 @@ and open http://localhost:4000.
 
 ```
 _config.yml        site settings (start here)
-_data/profile.yml  home page wording, research, art, journey
+_data/profile.yml  home page wording, research, skills, experience
 _data/course.yml   course page content
 _posts/            your blog posts
 _layouts/          page templates
 _includes/         header, footer, waterline, contact form, artwork frame
 assets/css/        the theme
 about.md           About page
-art.html           Art page (gallery built from profile.yml)
-assets/images/art/ placeholder paintings — replace with your own
+art.html           Art page (unpublished: it has no artwork yet)
 course.md          Course page intro text
 topics.html        Topics page (auto-generated from tags)
 blog/index.html    Blog archive (auto-generated)

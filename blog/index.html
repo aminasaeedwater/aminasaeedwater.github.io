@@ -1,7 +1,10 @@
 ---
 layout: page
-title: Blog
-subtitle: Everything I've written, newest first.
+title: Writing
 permalink: /blog/
 ---
+{% if site.posts.size > 0 %}
 {% include post-list.html posts=site.posts limit=1000 %}
+{% else %}
+<p>There are no posts yet. In the meantime, see my <a href="{{ '/' | relative_url }}#research">publications</a>.</p>
+{% endif %}
