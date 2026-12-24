@@ -12,7 +12,7 @@ layout: default
       <p class="hero-intro">{{ p.hero.intro }}</p>
       {% if p.hero.open_to and p.hero.open_to != "" %}<p class="hero-open">{{ p.hero.open_to }}</p>{% endif %}
       <p class="hero-actions">
-        {% if site.contact.show %}<a class="btn btn-mint" href="#contact">Work with me</a>{% endif %}
+        {% if site.contact.show %}<a class="btn btn-mint" href="#contact">Research collaborations</a>{% endif %}
         {% if p.hero.cv and p.hero.cv != "" %}<a class="btn btn-ghost" href="{{ p.hero.cv | relative_url }}">Download CV</a>{% else %}<a class="btn btn-ghost" href="#work">See my work</a>{% endif %}
       </p>
     </div>
