@@ -139,8 +139,9 @@ code { font-size: .88em; background: var(--mint-wash); padding: .1em .35em; bord
 .hero h1, .page-hero h1 { color: #fff; }
 
 /* ---------- Hero ---------- */
-/* The gap under the menu bar (4.75rem tall) equals the gap under the buttons. */
-.hero-inner { padding-top: calc(4.75rem + var(--space-section)); padding-bottom: var(--space-section); }
+/* The photo fills the first screen. The words sit midway between the menu bar (4.75rem tall) and the bottom. */
+.hero { min-height: 100vh; min-height: 100svh; display: flex; }
+.hero-inner { width: 100%; align-self: center; padding-top: calc(4.75rem + var(--space-section)); padding-bottom: var(--space-section); }
 .hero h1 { line-height: 1.25; max-width: 28rem; margin-bottom: .9rem; }
 .hero-name { color: var(--signal); font-weight: 500; margin: 0 0 .6rem; }
 .hero-intro { color: #EEF7F5; max-width: 32rem; margin-bottom: 1rem; text-wrap: pretty; }
