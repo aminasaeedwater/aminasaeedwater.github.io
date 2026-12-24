@@ -179,16 +179,18 @@ code { font-size: .88em; background: var(--mint-wash); padding: .1em .35em; bord
 .case dd { margin: 0; }
 .case-result dd { color: var(--ink); font-weight: 500; }
 .case-text > a { display: inline-block; margin: 1rem 0 0 7.5rem; font-weight: 500; }
-/* Every picture is the same height: that of the text beside the first one, which runs the full width. */
+/* Two side by side, like a table without lines: pictures, titles and rows line up across each pair. */
 @media (min-width: 861px) {
-  .case img { height: 15.625rem; aspect-ratio: auto; object-fit: fill; }
-  .case:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); }
-  .case:first-child img { margin: 0; }
-  .case:first-child h3 { font-size: var(--text-xl); }
-  .case:first-child dl div { grid-template-columns: 1fr; }
-}
-@media (min-width: 1240px) {
-  .case img { height: 12.3rem; }
+  .case img { height: 12.3rem; aspect-ratio: auto; object-fit: fill; }
+  @supports (grid-template-rows: subgrid) {
+    .cases { --gap: clamp(3rem, 6vw, 5.5rem); row-gap: 0; margin-bottom: calc(-1 * var(--gap)); }
+    /* 7 rows: picture, title, place, need, built, result, link */
+    .case { display: grid; grid-row: span 7; grid-template-rows: subgrid; margin-bottom: var(--gap); }
+    .case-text { display: grid; grid-row: span 6; grid-template-rows: subgrid; align-items: start; }
+    .case dl { grid-row: 3 / span 3; grid-template-rows: subgrid; row-gap: 0; }
+    .case dl div + div { margin-top: .6rem; }
+    .case-text > a { grid-row: 6; justify-self: start; }
+  }
 }
 
 /* ---------- Awards ---------- */
