@@ -139,8 +139,8 @@ code { font-size: .88em; background: var(--mint-wash); padding: .1em .35em; bord
 .hero h1, .page-hero h1 { color: #fff; }
 
 /* ---------- Hero ---------- */
-.hero { min-height: min(100vh, 60rem); min-height: min(100svh, 60rem); display: flex; }
-.hero-inner { width: 100%; align-self: end; padding-top: 8rem; padding-bottom: clamp(4rem, 8vh, 6rem); }
+/* The gap under the menu bar (4.75rem tall) equals the gap under the buttons. */
+.hero-inner { padding-top: calc(4.75rem + var(--space-section)); padding-bottom: var(--space-section); }
 .hero h1 { line-height: 1.25; max-width: 28rem; margin-bottom: .9rem; }
 .hero-name { color: var(--signal); font-weight: 500; margin: 0 0 .6rem; }
 .hero-intro { color: #EEF7F5; max-width: 32rem; margin-bottom: 1rem; text-wrap: pretty; }
