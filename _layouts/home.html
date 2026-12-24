@@ -35,6 +35,43 @@ layout: default
   </div>
 </section>
 
+<!-- ============ ABOUT AND EXPERIENCE ============ -->
+<section class="band-mint about" id="about" aria-labelledby="about-title">
+  <div class="wrap about-text">
+      <h2 id="about-title">{{ p.about.heading }}</h2>
+      <p>{{ p.about.text }}</p>
+      <p>{{ p.about.text_2 }}</p>
+      <p>{{ p.about.memberships }}</p>
+  </div>
+  <div class="wrap split records">
+    <div class="record">
+      <h3>{{ p.about.experience_heading }}</h3>
+      <ul>
+        {% for e in p.about.experience %}<li class="dated"><span>{{ e.years }}</span><div><strong>{{ e.title }}</strong>{{ e.place }}</div></li>{% endfor %}
+      </ul>
+    </div>
+    <div class="record">
+      <h3>{{ p.about.education_heading }}</h3>
+      <ul>
+        {% for e in p.about.education %}<li><div><strong>{{ e.title }}</strong>{{ e.place }}</div></li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WRITING (appears once there is a post) ============ -->
+{% if site.posts.size > 0 %}
+<section class="band-paper" id="writing" aria-labelledby="writing-title">
+  <div class="wrap">
+    <div class="section-intro with-link">
+      <h2 id="writing-title">Latest writing</h2>
+      <a class="text-link" href="{{ '/blog/' | relative_url }}">All posts</a>
+    </div>
+    {% include post-list.html posts=site.posts limit=3 %}
+  </div>
+</section>
+{% endif %}
+
 <!-- ============ SELECTED WORK ============ -->
 <section class="band-paper" id="work" aria-labelledby="work-title">
   <div class="wrap">
@@ -127,43 +164,6 @@ layout: default
     </dl>
   </div>
 </section>
-
-<!-- ============ ABOUT AND EXPERIENCE ============ -->
-<section class="band-mint about" id="about" aria-labelledby="about-title">
-  <div class="wrap about-text">
-      <h2 id="about-title">{{ p.about.heading }}</h2>
-      <p>{{ p.about.text }}</p>
-      <p>{{ p.about.text_2 }}</p>
-      <p>{{ p.about.memberships }}</p>
-  </div>
-  <div class="wrap split records">
-    <div class="record">
-      <h3>{{ p.about.experience_heading }}</h3>
-      <ul>
-        {% for e in p.about.experience %}<li class="dated"><span>{{ e.years }}</span><div><strong>{{ e.title }}</strong>{{ e.place }}</div></li>{% endfor %}
-      </ul>
-    </div>
-    <div class="record">
-      <h3>{{ p.about.education_heading }}</h3>
-      <ul>
-        {% for e in p.about.education %}<li><div><strong>{{ e.title }}</strong>{{ e.place }}</div></li>{% endfor %}
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============ WRITING (appears once there is a post) ============ -->
-{% if site.posts.size > 0 %}
-<section class="band-paper" id="writing" aria-labelledby="writing-title">
-  <div class="wrap">
-    <div class="section-intro with-link">
-      <h2 id="writing-title">Latest writing</h2>
-      <a class="text-link" href="{{ '/blog/' | relative_url }}">All posts</a>
-    </div>
-    {% include post-list.html posts=site.posts limit=3 %}
-  </div>
-</section>
-{% endif %}
 
 {% include course-band.html %}
 {% include contact.html %}
