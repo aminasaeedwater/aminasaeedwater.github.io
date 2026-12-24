@@ -1,8 +1,9 @@
 ---
 layout: page
 title: Topics
-subtitle: Posts grouped by subject. Add topics to any post with a "tags" line at the top.
+subtitle: Posts grouped by subject.
 permalink: /topics/
+sitemap: false   # delete this line once you have posts, so search engines list the page
 ---
 {% assign tags = site.tags | sort %}
 {% if tags.size > 0 %}

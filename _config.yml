@@ -1,16 +1,17 @@
 # ---------------------------------------------------------------
 #  SITE SETTINGS — edit the values in quotes, then commit.
 #  Changes appear on the live site within ~1 minute.
-#  All home-page wording (about, stats, research, art, journey)
+#  All home-page wording (work, skills, research, about, contact)
 #  lives in _data/profile.yml.
 # ---------------------------------------------------------------
 
-# Top bar and browser tab show: "Amina Saeed · WATER RESEARCH"
+# The browser tab and search results show: "Amina Saeed | Water Data Scientist"
+# (the logo in the top bar is a drawing and does not change with these)
 title: "Amina Saeed"
-tagline: "Water Research"
+tagline: "Water Data Scientist"
 
 # Used by search engines and link previews
-description: "Dr. Amina Saeed —  water researcher and a data scientist with intersts in Machine Learning and Artificial Inetlligence application in water science. Research, writing about water quality in rivers and estuaries in a changing climate."
+description: "Dr. Amina Saeed, water data scientist in Perth, Western Australia. Forecasts, dashboards and machine-learning tools for water, backed by published research."
 
 # Optional: a wide photo of dark water behind the top of the home page.
 # Leave blank to use the built-in painted water texture.
@@ -20,16 +21,26 @@ hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Melville_water_e
 
 author:
   name: "Dr. Amina Saeed"
-  role: "Water scientist"
+  role: "Water data scientist"
+  location: "Perth, Western Australia"
   email: "aas552@nyu.edu"            # e.g. "maya@example.com" — shown as a link and used by the contact form
   linkedin: "https://www.linkedin.com/in/amina-abdulrahman-saeed"         # full URL to your LinkedIn profile, or blank
+  scholar: "https://scholar.google.com/citations?hl=en&user=x4AMSOUAAAAJ"          # full URL to your Google Scholar profile, or blank
+
+# Tells search engines that these profiles belong to the same person
+social:
+  name: "Dr. Amina Saeed"
+  links:
+    - "https://www.linkedin.com/in/amina-abdulrahman-saeed"
+    - "https://scholar.google.com/citations?hl=en&user=x4AMSOUAAAAJ"
 
 
 # ---------------------------------------------------------------
-#  COURSE — the course strip on the home page and /course
+#  COURSE — hidden for now. To bring it back, set show: true here
+#  and delete the "published: false" line in course.md.
 # ---------------------------------------------------------------
 course:
-  show: true                       # false hides the course everywhere
+  show: false                      # false hides the course everywhere
   title: "Practical AI for Water professionals"
   status: "Waitlist open"          # e.g. "Waitlist open", "Enrolling now"
   summary: "A self-paced online course for operators, engineers and managers who want to find, measure and reduce non-revenue water."
@@ -39,8 +50,8 @@ course:
 # ---------------------------------------------------------------
 #  CONTACT FORM — GitHub Pages can't send email itself, so the form
 #  posts to a free form service. Create a form at formspree.io, then
-#  paste its endpoint here. Blank = the form opens the visitor's
-#  email app addressed to author.email instead.
+#  paste its endpoint here. Blank = the form is hidden and visitors
+#  see your email address and LinkedIn instead.
 # ---------------------------------------------------------------
 contact:
   show: true

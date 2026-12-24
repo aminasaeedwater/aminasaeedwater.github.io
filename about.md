@@ -4,23 +4,12 @@ title: About
 permalink: /about/
 ---
 
-<!-- Replace this text with your own story. The short version on the
-     home page comes from _data/profile.yml. -->
+<!-- This page reuses the wording under "about:" in _data/profile.yml. -->
 
 {{ site.data.profile.about.text }}
 
-{{ site.data.profile.about.art_text }}
+{{ site.data.profile.about.text_2 }}
 
-## Research
+{{ site.data.profile.about.memberships }}
 
-- Freshwater systems and catchment resilience
-- Coastal ecosystems and the land–sea boundary
-- Climate adaptation and how observations inform decisions
-
-## Art practice
-
-Watercolour and ink, made alongside fieldwork. See the [studio]({{ '/art/' | relative_url }}).
-
-## Get in touch
-
-Use the [contact form]({{ '/' | relative_url }}#contact) on the home page.
+See my [selected work]({{ '/' | relative_url }}#work), [publications]({{ '/' | relative_url }}#research) and [experience]({{ '/' | relative_url }}#about), or [get in touch]({{ '/' | relative_url }}#contact).

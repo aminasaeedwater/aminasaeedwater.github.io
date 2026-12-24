@@ -2,6 +2,7 @@
 layout: course
 title: Course
 permalink: /course/
+published: false
 ---
 
 <!--
