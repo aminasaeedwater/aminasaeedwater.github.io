@@ -4,12 +4,12 @@
 # ---------------------------------------------------------------
 
 hero:
-  eyebrow: "Dr. Amina Saeed, water data scientist"
+  eyebrow: "Dr. Amina Saeed, water data scientist and researcher"
   # The main message, in large type. Keep it to about 12 words.
   headline: "I turn water data into forecasts and tools that managers can act on"
-  intro: "I'm an environmental and chemical engineer and data scientist with experience in mining, government and research. I combine sensors, models and machine learning to show what is happening in the water, and what comes next."
+  intro: "I'm an environmental and chemical engineer and data scientist with experience in industry, government and universities across Australia and the UAE. I combine sensors, models and machine learning to show what is happening in the water, and what comes next."
   # What you are open to. Leave blank to hide the line.
-  open_to: "Open to water and environmental data roles, consulting and research collaboration."
+  open_to: "Open to industry and academic roles, consulting and research collaboration."
   # Path to a photo, e.g. "/assets/images/portrait.jpg". Leave blank for no photo.
   portrait: ""
   portrait_alt: "Dr. Amina Saeed"
@@ -26,15 +26,20 @@ proof:
       text: "Data analyst and water engineer"
     - name: "DBCA"
       text: "Western Australian Government"
+    - name: "ADMA-OPCO"
+      text: "Process engineer, Abu Dhabi, UAE"
     - name: "UWA"
-      text: "PhD, Environmental Engineering"
+      text: "PhD and research, Perth"
     - name: "NYU"
-      text: "MSc, Environmental Engineering"
+      text: "MSc in New York, teaching in Abu Dhabi"
+    - name: "UAEU"
+      text: "BSc, UAE University"
 
 work:
   heading: "Selected work"
   intro: "Tools for industry and government, then published research. Work for employers is described in general terms because the details are confidential."
   # Each case study: need, built and result. "result" and "links" are optional.
+  # built_label changes the words "What I built" for one case study.
   projects:
     - title: "Real-time estuary dashboard"
       where: "Department of Biodiversity, Conservation and Attractions (DBCA)"
@@ -49,6 +54,12 @@ work:
       need: "Managers have to decide where to mine before every answer is in."
       built: "Machine-learning tools that predict the grade of the ore."
       result: "Predictions that help managers decide where to mine."
+    - title: "Process safety offshore"
+      where: "Abu Dhabi Marine Operating Company (ADMA-OPCO), UAE"
+      need: "Offshore oil and gas facilities have to release pressure and handle leaks safely."
+      built_label: "What I did"
+      built: "Checked flare and relief systems, and modelled pipeline flow and gas dispersion."
+      result: "Wrote the company's procedure on the skills needed to lead hazard studies (HAZOP)."
     - title: "AlgAlert: early warning for algal blooms"
       where: "Published in Ecological Informatics, 2025"
       need: "Bloom warnings are most useful before the bloom arrives."
@@ -74,21 +85,56 @@ work:
         - text: "Read the thesis record"
           url: "https://doi.org/10.26182/2j6j-8e70"
 
+# Awards and recognition. "note" is optional.
+awards:
+  heading: "Awards and recognition"
+  items:
+    - title: "First Prize, Chancellor's Undergraduate Research Award"
+      from: "UAE University, 2008–2009"
+    - title: "Sheikh Mohamed bin Zayed Scholarship"
+      from: "For Master's study at New York University, 2010–2012"
+    - title: "UAE Government Scholarship"
+      from: "For the top 2% in the national high school examination, 2004"
+    - title: "Outstanding Engineering Student Award"
+      from: "Awarded by the Engineering School"
+    - title: "UWA research scholarships"
+      from: "Scholarship for International Research Fees and Ad Hoc Postgraduate Scholarship, 2018–2022"
+    - title: "Research funding for the Estuary Observatory"
+      from: "DBCA project fund and UWA RiverLab fund, supporting my PhD research"
+
+teaching:
+  heading: "Teaching and mentoring"
+  items:
+    - title: "Global Academic Fellow"
+      place: "New York University Abu Dhabi, 2012–2014"
+      text: "Led tutorials and laboratories across nine core engineering units, including fluid mechanics, heat transport and solid mechanics. Wrote laboratory manuals and designed experiments for first-year students."
+    - title: "Tutor and Laboratory Demonstrator"
+      place: "The University of Western Australia, 2017 and 2020"
+      text: "Taught unit operations and the finite element method, and assessed design projects and presentations."
+    - title: "Training and mentoring"
+      place: "Research and industry"
+      text: "Trained field teams to calibrate and deploy water quality sensors, and mentored graduate engineers, geologists and interns in data analysis and machine learning."
+
 skills:
   heading: "Skills and tools"
   groups:
     - title: "Modelling and forecasting"
       text: "Machine learning, deep learning, time-series forecasting, 3D hydrodynamic and water quality modelling, model calibration and validation"
     - title: "Water and environment"
-      text: "Water quality monitoring, high-frequency sensors, water accounting, estuary and catchment science"
+      text: "Water quality monitoring, water accounting, estuary and catchment science, life cycle assessment (SimaPro)"
+    - title: "Sensors and monitoring"
+      text: "Sensor design and calibration, high-frequency deployment, mooring design, data quality control"
+    - title: "Process engineering"
+      text: "Hydraulic, process and dispersion modelling (PIPESIM, HYSYS, PHAST), COMSOL Multiphysics, process safety"
     - title: "Programming and data"
-      text: "Python, R, SQL, MATLAB, Git, PostgreSQL, SQL Server, AWS"
+      text: "Python, R, SQL, MATLAB, Git, PostgreSQL, SQL Server, AWS, Linux and high-performance computing"
     - title: "Dashboards and maps"
       text: "R Shiny, Power BI, Excel, ArcGIS Pro, QGIS, Global Mapper"
 
 research:
   heading: "Research and publications"
   intro: "From rivers to coastal waters, my research connects what we can measure with what we can explain and forecast."
+  metrics: "126 citations and an h-index of 4 (Google Scholar, October 2026)."
   # icon can be: drop, waves, leaf, pulse, layers
   areas:
     - icon: drop
@@ -96,7 +142,7 @@ research:
       text: "How physical and biogeochemical processes control them in rivers, estuaries and coastal waters."
     - icon: pulse
       title: "High-frequency observation"
-      text: "In-situ sensors and estuary observatories that capture rapid changes in water quality."
+      text: "In-situ sensors and estuary observatories that capture rapid changes in water quality, and the design of the sensors themselves."
     - icon: layers
       title: "Models and machine learning"
       text: "3D models and machine learning that explain what drives water quality and forecast it."
@@ -113,7 +159,7 @@ research:
       url: "https://doi.org/10.1016/j.envsoft.2023.105884"
     - year: "2022"
       title: "Identification of controls on estuary metabolism using high-frequency data and numerical modelling"
-      authors: "Saeed, A."
+      authors: "<strong>Saeed, A.</strong>"
       venue: "PhD thesis, The University of Western Australia"
       url: "https://doi.org/10.26182/2j6j-8e70"
     - year: "2019"
@@ -121,11 +167,17 @@ research:
       authors: "Huang, P., Trayler, K., Wang, B., Saeed, A., Oldham, C. E., Busch, B., Hipsey, M. R."
       venue: "Journal of Marine Systems, 199, 103218"
       url: "https://doi.org/10.1016/j.jmarsys.2019.103218"
+    - year: "2019"
+      title: "Thermal conductivity data for refrigerant mixtures containing R1234yf and R1234ze(E)"
+      authors: "Mylona, S. K., Hughes, T. J., Saeed, A. A., Rowland, D., Park, J., Tsuji, T., Tanaka, Y., Seiki, Y., May, E. F."
+      venue: "Journal of Chemical Thermodynamics, 133, 135–142"
+      url: "https://doi.org/10.1016/j.jct.2019.01.028"
+      note: "The data were used to tune the model in NIST REFPROP, a reference database for fluid properties."
   note: "I also review papers for Environmental Modelling & Software and Earth Systems and Environment."
 
 about:
   heading: "From sensors to operational tools"
-  text: "I started out building and testing dissolved oxygen and thermophysical sensors at NYU and UWA. My PhD at The University of Western Australia took me from the sensor to the whole estuary, combining live observations with a 3D model."
+  text: "I trained as a chemical engineer at UAE University, then built a fibre-optic oxygen sensor for my MSc at NYU. I went back to the UAE to teach engineering at NYU Abu Dhabi and to work as a process engineer in offshore oil and gas. Research brought me to Perth, where my PhD took me from the single sensor to the whole estuary, combining live observations with a 3D model."
   text_2: "Since then I have worked in government and in mining, turning models into tools that people use to make decisions. I like work that sits between the science and the people who need an answer from it."
   experience_heading: "Experience"
   experience:
@@ -138,9 +190,18 @@ about:
     - years: "2022–2023"
       title: "Environmental Officer, Water Quality"
       place: "DBCA, Perth"
+    - years: "2018–2022"
+      title: "Doctoral Researcher"
+      place: "The University of Western Australia, Perth"
+    - years: "2016–2017"
+      title: "Research Officer, Sensor Development"
+      place: "The University of Western Australia, Perth"
     - years: "2014–2016"
       title: "Process Engineer"
-      place: "Abu Dhabi Marine Operating Company"
+      place: "Abu Dhabi Marine Operating Company (ADMA-OPCO), UAE"
+    - years: "2012–2014"
+      title: "Global Academic Fellow"
+      place: "New York University Abu Dhabi, UAE"
   education_heading: "Education"
   education:
     - title: "PhD, Environmental Engineering"
@@ -151,8 +212,8 @@ about:
       place: "United Arab Emirates University, with distinction"
     - title: "Micro-credential, Strategic Decarbonisation Management"
       place: "Murdoch University, high distinction"
-  memberships: "Member of the Australian Water Association, Engineers Australia and AusIMM."
+  memberships: "Member of the Australian Water Association, Engineers Australia and AusIMM. I also serve on the NYU Abu Dhabi Sheikh Mohamed bin Zayed Scholars Alumni Board."
 
 contact:
   heading: "Work with me"
-  text: "Hiring for a water or environmental data role, planning a project, or looking for a research collaborator? Tell me what you need and I'll get back to you."
+  text: "Hiring for an industry or academic role, planning a project, or looking for a research collaborator? Tell me what you need and I'll get back to you."

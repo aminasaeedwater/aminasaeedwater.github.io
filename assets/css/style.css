@@ -180,8 +180,8 @@ code { font-size: .88em; background: var(--mint-wash); padding: .1em .35em; bord
 /* ---------- Proof strip ---------- */
 .proof { padding: 1.5rem 0 0; }
 .proof h2 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 400; letter-spacing: 0; color: var(--muted); margin: 0 0 1rem; }
-.proof ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem 2rem; list-style: none; margin: 0; padding: 0 0 2rem; border-bottom: 1px solid var(--line); }
-.proof strong { display: block; font-family: var(--font-display); font-weight: 400; font-size: var(--text-num); line-height: 1.1; color: var(--ink); }
+.proof ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem 2rem; list-style: none; margin: 0; padding: 0 0 2rem; border-bottom: 1px solid var(--line); }
+.proof strong { display: block; white-space: nowrap; font-family: var(--font-display); font-weight: 400; font-size: var(--text-num); line-height: 1.1; color: var(--ink); }
 .proof span { display: block; margin-top: .35rem; font-size: var(--text-md); color: var(--muted); }
 
 /* ---------- Case studies ---------- */
@@ -195,6 +195,18 @@ code { font-size: .88em; background: var(--mint-wash); padding: .1em .35em; bord
 .case dd { margin: 0; max-width: 34rem; }
 .case-result dd { color: var(--ink); font-weight: 500; }
 .case-body > a { display: inline-block; margin: .9rem 0 0 8.25rem; font-weight: 500; }
+
+/* ---------- Awards ---------- */
+.awards { list-style: none; margin: 1.75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem clamp(1.5rem, 4vw, 3rem); }
+.awards li { border-top: 2px solid var(--lagoon); padding-top: 1rem; }
+.awards h3 { font-size: var(--text-xl); line-height: 1.25; margin-bottom: .5rem; }
+.awards p { font-size: var(--text-md); margin: 0; }
+
+/* ---------- Teaching ---------- */
+.teaching { display: grid; gap: 1.75rem; }
+.teaching h3 { margin-bottom: .2rem; }
+.teaching p { margin: 0; max-width: 40rem; }
+.teaching .teaching-place { font-size: var(--text-md); color: var(--muted); margin-bottom: .4rem; }
 
 /* ---------- Skills ---------- */
 .split { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); gap: 1.5rem clamp(2rem, 6vw, 5rem); align-items: start; }
@@ -211,6 +223,8 @@ code { font-size: .88em; background: var(--mint-wash); padding: .1em .35em; bord
 .pub-year { color: var(--muted); font-size: var(--text-md); line-height: 1.6; }
 .pubs h3 { max-width: 44rem; line-height: 1.35; margin-bottom: .35rem; }
 .pubs p { font-size: var(--text-md); margin: 0; }
+.metrics { color: var(--ink); font-weight: 500; }
+.pubs .pub-extra { color: var(--ink); margin-top: .35rem; }
 .pubs-note { margin: 1.25rem 0 0; }
 
 /* ---------- About and experience ---------- */
@@ -384,7 +398,7 @@ details p { margin: .6rem 0 0; }
 
 /* ---------- Small screens ---------- */
 @media (max-width: 860px) {
-  .split, .about .split, .studio-inner, .contact-inner, .case, .areas { grid-template-columns: 1fr; }
+  .split, .about .split, .studio-inner, .contact-inner, .case, .areas, .awards { grid-template-columns: 1fr; }
   .hero-inner.with-portrait { grid-template-columns: 1fr; }
   .portrait { order: -1; width: 9rem; }
   .proof ul { grid-template-columns: 1fr 1fr; }
