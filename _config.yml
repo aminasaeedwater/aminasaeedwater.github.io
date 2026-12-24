@@ -5,9 +5,10 @@
 #  lives in _data/profile.yml.
 # ---------------------------------------------------------------
 
-# Top bar and browser tab show: "Amina Saeed · WATER RESEARCH"
+# The browser tab and search results show: "Amina Saeed | Water Data Scientist"
+# (the logo in the top bar is a drawing and does not change with these)
 title: "Amina Saeed"
-tagline: "Water Research"
+tagline: "Water Data Scientist"
 
 # Used by search engines and link previews
 description: "Dr. Amina Saeed, water data scientist in Perth, Western Australia. Forecasts, dashboards and machine-learning tools for water, backed by published research."

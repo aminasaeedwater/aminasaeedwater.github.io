@@ -106,18 +106,20 @@ layout: default
 
 <!-- ============ ABOUT AND EXPERIENCE ============ -->
 <section class="band-mint about" id="about" aria-labelledby="about-title">
-  <div class="wrap split">
-    <div class="about-text">
+  <div class="wrap about-text">
       <h2 id="about-title">{{ p.about.heading }}</h2>
       <p>{{ p.about.text }}</p>
       <p>{{ p.about.text_2 }}</p>
       <p>{{ p.about.memberships }}</p>
-    </div>
+  </div>
+  <div class="wrap split records">
     <div class="record">
       <h3>{{ p.about.experience_heading }}</h3>
       <ul>
         {% for e in p.about.experience %}<li class="dated"><span>{{ e.years }}</span><div><strong>{{ e.title }}</strong>{{ e.place }}</div></li>{% endfor %}
       </ul>
+    </div>
+    <div class="record">
       <h3>{{ p.about.education_heading }}</h3>
       <ul>
         {% for e in p.about.education %}<li><div><strong>{{ e.title }}</strong>{{ e.place }}</div></li>{% endfor %}

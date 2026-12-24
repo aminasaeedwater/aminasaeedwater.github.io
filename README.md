@@ -37,7 +37,7 @@ Almost everything is edited in two files. Open one on GitHub, click the pencil i
 
 **Course:** hidden for now. To bring it back, set `show: true` under `course:` in `_config.yml` and delete the `published: false` line in `course.md`.
 
-**CV:** upload a PDF to `assets/` and set `cv:` under `hero:` in `_data/profile.yml`. The "Download CV" button then appears. Use a version without your phone number or referees' details.
+**CV:** replace `assets/amina-saeed-cv.pdf` with a new PDF of the same name. To remove the "Download CV" button, set `cv: ""` under `hero:` in `_data/profile.yml`. Use a version without your phone number or referees' details.
 
 ---
 

@@ -15,7 +15,7 @@ hero:
   # A CV for visitors to download. Upload the PDF to assets/ and put its path
   # here, e.g. "/assets/amina-saeed-cv.pdf". Leave blank to hide the button.
   # Use a general version: no phone number, no referees' details.
-  cv: ""
+  cv: "/assets/amina-saeed-cv.pdf"
 
 # The strip under the headline
 proof:
@@ -32,21 +32,21 @@ proof:
 
 work:
   heading: "Selected work"
-  intro: "Operational tools for industry and government, and published forecasting research. I describe work for employers in general terms because the details are confidential."
+  intro: "Tools for industry and government, then published research. Work for employers is described in general terms because the details are confidential."
   # Each case study: need, built and result. "result" and "links" are optional.
   projects:
     - title: "Real-time estuary dashboard"
       where: "Department of Biodiversity, Conservation and Attractions (DBCA)"
       need: "People who manage an estuary need to see its water quality as it changes."
-      built: "A real-time water quality dashboard that turned estuary data into an operational tool."
+      built: "A real-time dashboard that puts current estuary water quality in one place."
     - title: "Water accounting for mine sites"
       where: "BHP"
-      need: "Mine sites need a clear account of the water they use."
-      built: "A water accounting tool, built as an operational tool."
+      need: "Mine sites have to account for the water they use."
+      built: "An operational tool that mine sites can use to do that accounting."
     - title: "Predicting ore grades"
       where: "BHP"
       need: "Managers have to decide where to mine before every answer is in."
-      built: "Machine-learning tools that predict ore grades."
+      built: "Machine-learning tools that predict the grade of the ore."
       result: "Predictions that help managers decide where to mine."
     - title: "AlgAlert: early warning for algal blooms"
       where: "Published in Ecological Informatics, 2025"
@@ -135,7 +135,7 @@ about:
       title: "Water and Decarbonisation Engineer"
       place: "BHP, Perth"
     - years: "2022–2023"
-      title: "Environmental Officer, water quality monitoring and data products"
+      title: "Environmental Officer, Water Quality"
       place: "DBCA, Perth"
     - years: "2014–2016"
       title: "Process Engineer"
