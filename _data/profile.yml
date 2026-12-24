@@ -6,7 +6,7 @@
 hero:
   eyebrow: "Dr. Amina Saeed, water data scientist and researcher"
   # The main message, in large type. Keep it to about 12 words.
-  headline: "I turn water data into forecasts and tools that managers can act on"
+  headline: "Turning water data into forecasts and tools that managers can act on"
   intro: "I'm an environmental and chemical engineer and data scientist with experience in industry, government and universities across Australia and the UAE. I combine sensors, models and machine learning to show what is happening in the water, and what comes next."
   # What you are open to. Leave blank to hide the line.
   open_to: "Open to industry and academic roles, consulting and research collaboration."
@@ -104,7 +104,7 @@ awards:
     - title: "UAE Government Scholarship"
       from: "For the top 2% in the national high school examination, 2004"
     - title: "Outstanding Engineering Student Award"
-      from: "Awarded by the Engineering School"
+      from: "UAE University, for a high GPA in chemical engineering"
     - title: "UWA research scholarships"
       from: "Scholarship for International Research Fees and Ad Hoc Postgraduate Scholarship, 2018–2022"
     - title: "Research funding for the Estuary Observatory"
