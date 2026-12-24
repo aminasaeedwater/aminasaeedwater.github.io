@@ -29,7 +29,8 @@ Almost everything is edited in two files. Open one on GitHub, click the pencil i
 | Hero text, case studies, skills, publications, about, experience | `_data/profile.yml` |
 | Course title, status, sign-up link | `_config.yml` → `course:` |
 | Course outline, audience, FAQ | `_data/course.yml` |
-| Colours | top of `assets/css/style.css` |
+| Artwork for each case study | `image:` under each project in `_data/profile.yml` |
+| Colours and text sizes | top of `assets/css/style.css` |
 
 **Your portrait:** the home page has no photo at the moment. To add one, upload it to `assets/images/` (4:5, portrait orientation) and set `portrait:` under `hero:` in `_data/profile.yml`.
 
@@ -93,7 +94,7 @@ _data/profile.yml  home page wording, research, skills, experience
 _data/course.yml   course page content
 _posts/            your blog posts
 _layouts/          page templates
-_includes/         header, footer, waterline, contact form, artwork frame
+_includes/         header, footer, contact form, artwork frame
 assets/css/        the theme
 about.md           About page
 art.html           Art page (unpublished: it has no artwork yet)

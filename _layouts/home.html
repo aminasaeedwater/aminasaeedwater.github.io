@@ -23,7 +23,6 @@ layout: default
   {% if photo != "" and site.hero_image_credit %}
   <p class="photo-credit">{% if site.hero_image_credit_url %}<a href="{{ site.hero_image_credit_url }}">{{ site.hero_image_credit }}</a>{% else %}{{ site.hero_image_credit }}{% endif %}</p>
   {% endif %}
-  {% include waterline.html %}
 </section>
 
 <!-- ============ PROOF STRIP ============ -->
@@ -43,32 +42,33 @@ layout: default
       <h2 id="work-title">{{ p.work.heading }}</h2>
       <p>{{ p.work.intro }}</p>
     </div>
+    <div class="cases">
     {% for w in p.work.projects %}
     <article class="case">
-      <header>
+      {% if w.image %}<img src="{{ w.image | relative_url }}" alt="" width="1200" height="675" loading="lazy">{% endif %}
+      <div class="case-text">
         <h3>{{ w.title }}</h3>
-        <p>{{ w.where }}</p>
-      </header>
-      <div class="case-body">
+        <p class="case-where">{{ w.where }}</p>
         <dl>
           <div><dt>The need</dt><dd>{{ w.need }}</dd></div>
-          <div><dt>What I built</dt><dd>{{ w.built }}</dd></div>
+          <div><dt>{{ w.built_label | default: "What I built" }}</dt><dd>{{ w.built }}</dd></div>
           {% if w.result %}<div class="case-result"><dt>The result</dt><dd>{{ w.result }}</dd></div>{% endif %}
         </dl>
         {% for l in w.links %}<a href="{{ l.url }}">{{ l.text }}</a>{% endfor %}
       </div>
     </article>
     {% endfor %}
+    </div>
   </div>
 </section>
 
-<!-- ============ SKILLS ============ -->
-<section class="band-mint" id="skills" aria-labelledby="skills-title">
-  <div class="wrap split">
-    <h2 id="skills-title">{{ p.skills.heading }}</h2>
-    <dl class="skills">
-      {% for g in p.skills.groups %}<div><dt>{{ g.title }}</dt><dd>{{ g.text }}</dd></div>{% endfor %}
-    </dl>
+<!-- ============ AWARDS ============ -->
+<section class="band-dark" id="awards" aria-labelledby="awards-title">
+  <div class="wrap">
+    <h2 id="awards-title">{{ p.awards.heading }}</h2>
+    <ul class="awards">
+      {% for a in p.awards.items %}<li><h3>{{ a.title }}</h3><p>{{ a.from }}</p></li>{% endfor %}
+    </ul>
   </div>
 </section>
 
@@ -78,6 +78,7 @@ layout: default
     <div class="section-intro">
       <h2 id="research-title">{{ p.research.heading }}</h2>
       <p>{{ p.research.intro }}</p>
+      {% if p.research.metrics and p.research.metrics != "" %}<p class="metrics">{{ p.research.metrics }}</p>{% endif %}
     </div>
     <div class="areas">
       {% for a in p.research.areas %}
@@ -94,13 +95,36 @@ layout: default
         <span class="pub-year">{{ b.year }}</span>
         <div>
           <h3><a href="{{ b.url }}">{{ b.title }}</a></h3>
-          <p>{{ b.authors | replace: "Saeed, A.", "<strong>Saeed, A.</strong>" }}</p>
+          <p>{{ b.authors | replace: "Saeed, A. A.", "<strong>Saeed, A. A.</strong>" | replace: "Saeed, A.,", "<strong>Saeed, A.</strong>," }}</p>
           <p>{{ b.venue }}</p>
+          {% if b.note %}<p class="pub-extra">{{ b.note }}</p>{% endif %}
         </div>
       </li>
       {% endfor %}
     </ul>
-    <p class="pubs-note">{{ p.research.note }}{% if site.author.scholar and site.author.scholar != "" %} <a href="{{ site.author.scholar }}">See my Google Scholar profile</a>.{% endif %}</p>
+    <p class="pubs-note">{{ p.research.note }}{% if site.author.scholar and site.author.scholar != "" %} <a href="{{ site.author.scholar }}">See my Google Scholar profile</a>{% if site.author.orcid and site.author.orcid != "" %} or <a href="https://orcid.org/{{ site.author.orcid }}">my ORCID record</a>{% endif %}.{% endif %}</p>
+  </div>
+</section>
+
+<!-- ============ TEACHING ============ -->
+<section class="band-bright" id="teaching" aria-labelledby="teaching-title">
+  <div class="wrap">
+    <h2 id="teaching-title">{{ p.teaching.heading }}</h2>
+    <div class="teaching">
+      <p class="teaching-lead">{{ p.teaching.lead }}</p>
+      <p>{{ p.teaching.text }}</p>
+      <p class="teaching-roles">{{ p.teaching.roles }}</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="band-paper" id="skills" aria-labelledby="skills-title">
+  <div class="wrap">
+    <h2 id="skills-title">{{ p.skills.heading }}</h2>
+    <dl class="skills">
+      {% for g in p.skills.groups %}<div><dt>{{ g.title }}</dt><dd>{{ g.text }}</dd></div>{% endfor %}
+    </dl>
   </div>
 </section>
 

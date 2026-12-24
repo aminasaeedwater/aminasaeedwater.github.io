@@ -1,6 +1,6 @@
 {% if site.contact.show %}{% assign c = site.data.profile.contact %}
 {% assign has_form = false %}{% if site.contact.form_action and site.contact.form_action != "" %}{% assign has_form = true %}{% endif %}
-<section class="contact" id="contact" aria-labelledby="contact-title">
+<section class="contact"{% if site.hero_image and site.hero_image != "" %} style="--hero-photo: url('{{ site.hero_image | relative_url }}')"{% endif %} id="contact" aria-labelledby="contact-title">
   <div class="wrap{% if has_form %} contact-inner{% endif %}">
     <div class="contact-text">
       <h2 id="contact-title">{{ c.heading }}</h2>

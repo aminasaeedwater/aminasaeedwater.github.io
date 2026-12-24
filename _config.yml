@@ -11,11 +11,11 @@ title: "Amina Saeed"
 tagline: "Water Data Scientist"
 
 # Used by search engines and link previews
-description: "Dr. Amina Saeed, water data scientist in Perth, Western Australia. Forecasts, dashboards and machine-learning tools for water, backed by published research."
+description: "Dr. Amina Saeed, water data scientist and researcher in Perth, Western Australia. Forecasts, dashboards and machine-learning tools for water, with research and teaching experience in Australia and the UAE."
 
 # Optional: a wide photo of dark water behind the top of the home page.
 # Leave blank to use the built-in painted water texture.
-hero_image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Melville_water_east.jpg/1920px-Melville_water_east.jpg"
+hero_image: "/assets/images/river.jpg"
 hero_image_credit: "Melville Water, Swan River. Photo: JarrahTree, CC BY 2.5 AU"
 hero_image_credit_url: "https://commons.wikimedia.org/wiki/File:Melville_water_east.jpg"         # e.g. "/assets/images/ocean.jpg"
 
@@ -26,6 +26,7 @@ author:
   email: "aas552@nyu.edu"            # e.g. "maya@example.com" — shown as a link and used by the contact form
   linkedin: "https://www.linkedin.com/in/amina-abdulrahman-saeed"         # full URL to your LinkedIn profile, or blank
   scholar: "https://scholar.google.com/citations?hl=en&user=x4AMSOUAAAAJ"          # full URL to your Google Scholar profile, or blank
+  orcid: "0000-0002-3402-4022"           # your ORCID number, or blank
 
 # Tells search engines that these profiles belong to the same person
 social:
@@ -33,6 +34,7 @@ social:
   links:
     - "https://www.linkedin.com/in/amina-abdulrahman-saeed"
     - "https://scholar.google.com/citations?hl=en&user=x4AMSOUAAAAJ"
+    - "https://orcid.org/0000-0002-3402-4022"
 
 
 # ---------------------------------------------------------------
