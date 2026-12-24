@@ -10,7 +10,8 @@ hero:
   intro: "I'm an environmental and chemical engineer and data scientist with experience in mining, government and research. I combine sensors, models and machine learning to show what is happening in the water, and what comes next."
   # What you are open to. Leave blank to hide the line.
   open_to: "Open to water and environmental data roles, consulting and research collaboration."
-  portrait: "/assets/images/portrait.jpg"
+  # Path to a photo, e.g. "/assets/images/portrait.jpg". Leave blank for no photo.
+  portrait: ""
   portrait_alt: "Dr. Amina Saeed"
   # A CV for visitors to download. Upload the PDF to assets/ and put its path
   # here, e.g. "/assets/amina-saeed-cv.pdf". Leave blank to hide the button.

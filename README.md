@@ -31,7 +31,7 @@ Almost everything is edited in two files. Open one on GitHub, click the pencil i
 | Course outline, audience, FAQ | `_data/course.yml` |
 | Colours | top of `assets/css/style.css` |
 
-**Your portrait:** replace `assets/images/portrait.jpg` with a new photo (4:5, portrait orientation), or change the path under `hero:` in `_data/profile.yml`.
+**Your portrait:** the home page has no photo at the moment. To add one, upload it to `assets/images/` (4:5, portrait orientation) and set `portrait:` under `hero:` in `_data/profile.yml`.
 
 **Contact form:** GitHub Pages can't send email, so the form needs a free form service. Create a form at formspree.io, copy its endpoint (looks like `https://formspree.io/f/abcdwxyz`) into `contact: form_action:` in `_config.yml`. Without it, the form is hidden and visitors see your email address and LinkedIn instead.
 
