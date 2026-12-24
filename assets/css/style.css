@@ -178,12 +178,16 @@ code { font-size: .88em; background: var(--mint-wash); padding: .1em .35em; bord
 .case dd { margin: 0; }
 .case-result dd { color: var(--ink); font-weight: 500; }
 .case-text > a { display: inline-block; margin: 1rem 0 0 7.5rem; font-weight: 500; }
-/* the first one runs the full width, with the picture as tall as the text beside it */
+/* Every picture is the same height: that of the text beside the first one, which runs the full width. */
 @media (min-width: 861px) {
+  .case img { height: 15.625rem; aspect-ratio: auto; object-fit: fill; }
   .case:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); }
-  .case:first-child img { margin: 0; aspect-ratio: auto; height: 0; min-height: 100%; object-fit: fill; }
+  .case:first-child img { margin: 0; }
   .case:first-child h3 { font-size: var(--text-xl); }
   .case:first-child dl div { grid-template-columns: 1fr; }
+}
+@media (min-width: 1240px) {
+  .case img { height: 12.3rem; }
 }
 
 /* ---------- Awards ---------- */
