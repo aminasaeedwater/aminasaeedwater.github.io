@@ -24,5 +24,18 @@
     {{ content }}
   </main>
   {% include footer.html %}
+  <script>
+    // Phone menu, and a solid top bar once the page has been scrolled
+    (function () {
+      var root = document.documentElement, bar = document.querySelector('.site-header'), btn = bar.querySelector('.menu-button');
+      root.classList.add('js');
+      function setMenu(open) { bar.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); }
+      btn.addEventListener('click', function () { setMenu(!bar.classList.contains('open')); });
+      bar.querySelector('nav').addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && bar.classList.contains('open')) { setMenu(false); btn.focus(); } });
+      function onScroll() { bar.classList.toggle('solid', window.scrollY > 40); }
+      addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    })();
+  </script>
 </body>
 </html>

@@ -23,7 +23,6 @@ layout: default
   {% if photo != "" and site.hero_image_credit %}
   <p class="photo-credit">{% if site.hero_image_credit_url %}<a href="{{ site.hero_image_credit_url }}">{{ site.hero_image_credit }}</a>{% else %}{{ site.hero_image_credit }}{% endif %}</p>
   {% endif %}
-  {% include waterline.html %}
 </section>
 
 <!-- ============ PROOF STRIP ============ -->
@@ -43,13 +42,13 @@ layout: default
       <h2 id="work-title">{{ p.work.heading }}</h2>
       <p>{{ p.work.intro }}</p>
     </div>
+    <div class="cases">
     {% for w in p.work.projects %}
     <article class="case">
-      <header>
+      {% if w.image %}<img src="{{ w.image | relative_url }}" alt="" width="1200" height="675" loading="lazy">{% endif %}
+      <div class="case-text">
         <h3>{{ w.title }}</h3>
-        <p>{{ w.where }}</p>
-      </header>
-      <div class="case-body">
+        <p class="case-where">{{ w.where }}</p>
         <dl>
           <div><dt>The need</dt><dd>{{ w.need }}</dd></div>
           <div><dt>{{ w.built_label | default: "What I built" }}</dt><dd>{{ w.built }}</dd></div>
@@ -59,11 +58,12 @@ layout: default
       </div>
     </article>
     {% endfor %}
+    </div>
   </div>
 </section>
 
 <!-- ============ AWARDS ============ -->
-<section class="band-mint" id="awards" aria-labelledby="awards-title">
+<section class="band-dark" id="awards" aria-labelledby="awards-title">
   <div class="wrap">
     <h2 id="awards-title">{{ p.awards.heading }}</h2>
     <ul class="awards">
@@ -107,8 +107,8 @@ layout: default
 </section>
 
 <!-- ============ TEACHING ============ -->
-<section class="band-mint" id="teaching" aria-labelledby="teaching-title">
-  <div class="wrap split">
+<section class="band-bright" id="teaching" aria-labelledby="teaching-title">
+  <div class="wrap">
     <h2 id="teaching-title">{{ p.teaching.heading }}</h2>
     <div class="teaching">
       <p class="teaching-lead">{{ p.teaching.lead }}</p>
@@ -120,7 +120,7 @@ layout: default
 
 <!-- ============ SKILLS ============ -->
 <section class="band-paper" id="skills" aria-labelledby="skills-title">
-  <div class="wrap split">
+  <div class="wrap">
     <h2 id="skills-title">{{ p.skills.heading }}</h2>
     <dl class="skills">
       {% for g in p.skills.groups %}<div><dt>{{ g.title }}</dt><dd>{{ g.text }}</dd></div>{% endfor %}
