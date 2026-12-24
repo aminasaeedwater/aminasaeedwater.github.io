@@ -104,16 +104,9 @@ awards:
 
 teaching:
   heading: "Teaching and mentoring"
-  items:
-    - title: "Global Academic Fellow"
-      place: "New York University Abu Dhabi, 2012–2014"
-      text: "Led tutorials and laboratories across nine core engineering units, including fluid mechanics, heat transport and solid mechanics. Wrote laboratory manuals and designed experiments for first-year students."
-    - title: "Tutor and Laboratory Demonstrator"
-      place: "The University of Western Australia, 2017 and 2020"
-      text: "Taught unit operations and the finite element method, and assessed design projects and presentations."
-    - title: "Training and mentoring"
-      place: "Research and industry"
-      text: "Trained field teams to calibrate and deploy water quality sensors, and mentored graduate engineers, geologists and interns in data analysis and machine learning."
+  lead: "I have taught nine core engineering units and assessed more than 300 students, in the UAE and Australia."
+  text: "At NYU Abu Dhabi I led tutorials and laboratories from fluid mechanics to solid mechanics, and designed the experiments that introduced first-year students to engineering. At The University of Western Australia I taught unit operations and the finite element method, and assessed design projects and presentations. I bring the same energy to the field and to industry, training sensor teams and mentoring graduate engineers, geologists and interns in data analysis and machine learning."
+  roles: "Global Academic Fellow, NYU Abu Dhabi, 2012–2014. Tutor and Laboratory Demonstrator, The University of Western Australia, 2017 and 2020."
 
 skills:
   heading: "Skills and tools"

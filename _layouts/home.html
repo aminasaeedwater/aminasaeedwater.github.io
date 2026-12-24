@@ -111,13 +111,9 @@ layout: default
   <div class="wrap split">
     <h2 id="teaching-title">{{ p.teaching.heading }}</h2>
     <div class="teaching">
-      {% for t in p.teaching.items %}
-      <div>
-        <h3>{{ t.title }}</h3>
-        <p class="teaching-place">{{ t.place }}</p>
-        <p>{{ t.text }}</p>
-      </div>
-      {% endfor %}
+      <p class="teaching-lead">{{ p.teaching.lead }}</p>
+      <p>{{ p.teaching.text }}</p>
+      <p class="teaching-roles">{{ p.teaching.roles }}</p>
     </div>
   </div>
 </section>
